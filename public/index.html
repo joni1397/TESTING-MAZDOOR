@@ -23,9 +23,9 @@
         <section id="resultPanel" class="result-panel" hidden>
           <div class="result-head"><div><p class="eyebrow">STAGE RESULT</p><h3 id="resultTitle">Ready for review</h3></div><button id="speakButton" class="quiet-button" type="button">🔊 Read aloud</button></div>
           <div id="result" class="result"></div><div id="fileList" class="file-list"></div>
-          <label class="field-label" for="revision">Revision or approval note <span class="optional">optional</span></label>
-          <textarea id="revision" rows="2" placeholder="Ask for a change, or leave blank to approve and continue…"></textarea>
-          <div class="action-row review-actions"><button id="continueButton" class="primary-button">Continue <span aria-hidden="true">→</span></button><button id="buildZipButton" class="quiet-button" type="button" hidden>Build ZIP</button><span id="gateHint">Review this stage before continuing.</span></div>
+          <label class="field-label" for="revision">Would you like changes?</label>
+          <textarea id="revision" rows="2" placeholder="Describe any changes, or leave this blank to approve…"></textarea>
+          <div class="action-row review-actions"><button id="reviseButton" class="quiet-button" type="button">Revise this stage</button><button id="continueButton" class="primary-button">Approve &amp; Continue <span aria-hidden="true">→</span></button><button id="buildZipButton" class="quiet-button" type="button" hidden>Build ZIP</button><span id="gateHint">Review the files, request changes, or approve to continue.</span></div>
         </section>
         <div id="completePanel" class="complete" hidden><h3>Workflow complete</h3><p>Your approved outputs are ready to download or package.</p><button id="finalZipButton" class="primary-button">Build project ZIP</button></div>
       </section>
