@@ -1,0 +1,8 @@
+{
+  "name": "six-agent-software-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local six-stage software studio powered by Ollama",
+  "scripts": { "start": "node server.js", "build": "node server.js --build" },
+  "engines": { "node": ">=18" }
+}

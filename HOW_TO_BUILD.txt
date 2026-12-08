@@ -1,0 +1,15 @@
+HOW TO BUILD AND RUN
+
+Requirements: Node.js 18 or newer. The application has no npm dependencies.
+
+Build a distributable ZIP:
+  Windows: double-click build.bat
+  macOS/Linux: run sh build.sh
+  Output: dist/six-agent-software-studio.zip
+
+Run the studio:
+  1. Start Ollama and pull a chat model, for example: ollama pull qwen2.5:1.5b
+  2. In this folder run: npm start
+  3. Open http://127.0.0.1:4173
+
+To stop the server, press Ctrl+C in the terminal. Configure model names and limits in config.json.

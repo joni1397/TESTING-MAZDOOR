@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#5966d9"><title>Six-Agent Software Studio</title>
+  <link rel="stylesheet" href="/public/style.css">
+  <script defer src="/public/app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div><p class="eyebrow">LOCAL OLLAMA WORKFLOW</p><h1>Software Studio</h1></div><div class="connection"><span id="statusDot" class="status-dot"></span><span id="modelStatus">Connecting to Ollama…</span></div></header>
+    <section class="workspace">
+      <nav class="rail" id="agentRail" aria-label="Workflow stages"></nav>
+      <section class="studio" aria-live="off">
+        <div class="agent-heading"><div id="robot" class="robot" aria-hidden="true">🔎</div><div><p id="stageEyebrow" class="eyebrow">AGENT 1 OF 6</p><h2 id="agentTitle">Researcher</h2><p id="agentSubtitle">Turning your idea into a clear, buildable specification.</p></div></div>
+        <label class="field-label" for="request">What would you like to build?</label>
+        <textarea id="request" rows="4" placeholder="Describe your idea, requirements, or task in any language…"></textarea>
+        <div class="tools-row"><label class="attach-button" for="files">＋ Attach files or images<input id="files" type="file" multiple accept="image/*,.txt,.md,.json,.js,.ts,.py,.html,.css,.csv"></label><button id="voiceButton" class="quiet-button" type="button">🎙 Voice</button><span id="attachmentHint">Text, images, paste, or voice</span></div>
+        <div id="attachments" class="attachments"></div>
+        <div class="action-row"><button id="runButton" class="primary-button">Run Researcher <span aria-hidden="true">→</span></button><span id="privacyNote">Runs on your local Ollama model.</span></div>
+        <div id="working" class="working" hidden><span class="pulse-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="workingText">Thinking…</span></div>
+        <div id="error" class="error" role="alert" hidden></div>
+        <section id="resultPanel" class="result-panel" hidden>
+          <div class="result-head"><div><p class="eyebrow">STAGE RESULT</p><h3 id="resultTitle">Ready for review</h3></div><button id="speakButton" class="quiet-button" type="button">🔊 Read aloud</button></div>
+          <div id="result" class="result"></div><div id="fileList" class="file-list"></div>
+          <label class="field-label" for="revision">Revision or approval note <span class="optional">optional</span></label>
+          <textarea id="revision" rows="2" placeholder="Ask for a change, or leave blank to approve and continue…"></textarea>
+          <div class="action-row review-actions"><button id="continueButton" class="primary-button">Continue <span aria-hidden="true">→</span></button><button id="buildZipButton" class="quiet-button" type="button" hidden>Build ZIP</button><span id="gateHint">Review this stage before continuing.</span></div>
+        </section>
+        <div id="completePanel" class="complete" hidden><h3>Workflow complete</h3><p>Your approved outputs are ready to download or package.</p><button id="finalZipButton" class="primary-button">Build project ZIP</button></div>
+      </section>
+    </section>
+    <footer><span>Six focused agents · one shared workflow</span><span id="runtimeHint">English interface · multilingual input/output</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
